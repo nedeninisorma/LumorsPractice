@@ -1,0 +1,18 @@
+name: LumorsPractice
+version: 1.0.0-recovery
+main: me.arzolk.practice.PracticePlugin
+api-version: '1.21.11'
+softdepend: [PlaceholderAPI, Citizens]
+commands:
+  arena:
+    description: Arena yönetimi
+    permission: practice.admin
+  party:
+    description: Parti yönetimi
+  pc:
+    description: Parti sohbeti
+  autopotion:
+    description: Otomatik iksir
+permissions:
+  practice.admin:
+    default: op
